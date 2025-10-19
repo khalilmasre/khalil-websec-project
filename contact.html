@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Me - 160206 - Khalil Imran Masre</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    function validateForm(e) {
+      e.preventDefault();
+      var name = document.getElementById('name').value.trim();
+      var email = document.getElementById('email').value.trim();
+      var country = document.getElementById('country').value.trim();
+      var comments = document.getElementById('comments').value.trim();
+      
+      if (!name || !email || !country || !comments) {
+        alert("Please fill all fields before submitting.");
+        return false;
+      }
+      alert("Form submitted successfully!");
+      document.getElementById('contactForm').reset();
+    }
+  </script>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a> |
+    <a href="contact.html">Contact Me</a>
+  </nav>
+
+  <h2>Contact Me</h2>
+
+  <form id="contactForm" onsubmit="validateForm(event)">
+    <label>Full Name:</label><br>
+    <input type="text" id="name" name="name"><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" id="email" name="email"><br><br>
+
+    <label>Country:</label><br>
+    <input type="text" id="country" name="country"><br><br>
+
+    <label>Comments:</label><br>
+    <textarea id="comments" name="comments"></textarea><br><br>
+
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>
+  
